@@ -18,11 +18,11 @@ n1=float(input("first number:"))
 n2=float(input("second number:"))
 if choice=="1":
   print("result:",add(n1,n2))
-if choice=="2":
+elif choice=="2":
   print("result:",sub(n1,n2))
-if choice=="3":
+elif choice=="3":
   print("result:",mul(n1,n2))
-if choice=="4":
+elif choice=="4":
   print("result:",div(n1,n2))
 else:
   print("wrong choice!")
